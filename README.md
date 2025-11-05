@@ -1,16 +1,18 @@
-## Hi there 👋
+###  سلام، من حنانه شریفی هستم. 👋
+** دانشجوی امنیت سایبری در **دانشگاه صنعتی امیرکبیر (پلی‌تکنیک تهران)
+تمام جزوات خودم در اینجا به اشتراک می‌گذارم. هدف من ایجاد یک منبع مفید و قابل دسترس برای سایر دانشجویان این رشته است تا بتوانیم با هم در ارتباط باشیم و یاد بگیریم.
+*اگر شما هم منبع مفیدی دارید، مشارکت (Contribute) شما در تکمیل این مخزن، کمک بزرگی به همه‌ی ما خواهد بود!*
+### 🔧 تخصص‌ها و علاقه‌مندی‌ها
+* **حوزه‌های اصلی:**
+    * رمزنگاری (Cryptography)
+    * پروتکل‌های امنیتی (Security Protocols)
+    * امنیت اطلاعات (Information Security)
+    * امنیت کامپیوتر (Computer Security)
+    * امنیت شبکه (Network Security)
+  ### 📫 راه‌های ارتباطی
 
-<!--
-**hananesharifi/hananesharifi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **بحث و گفتگو:** بهترین راه برای بحث در مورد جزوات، استفاده از بخش **Discussions** (در مخزن جزوات) خواهد بود.
+* **لینکدین:** linkedin.com/in/hannane-sharifi
+* **ایمیل آکادمیک:** [hannaneeeh.sh@aut.ac.ir](mailto:hannaneeeh.sh@aut.ac.ir)
+    
+  
